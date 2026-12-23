@@ -1,4 +1,4 @@
-package com.khmerdate;
+package io.github.sinawatra.khmerdate;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;

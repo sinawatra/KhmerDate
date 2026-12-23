@@ -14,7 +14,7 @@ This runs the tests, creates `target/khmerdate-2.0.0.jar` and installs it in you
 
 ```xml
 <dependency>
-  <groupId>com.khmerdate</groupId>
+  <groupId>io.github.sinawatra</groupId>
   <artifactId>khmerdate</artifactId>
   <version>2.0.0</version>
 </dependency>

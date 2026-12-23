@@ -1,6 +1,6 @@
-import com.khmerdate.KhmerDate;
-import com.khmerdate.MonthIndex;
-import com.khmerdate.MoonPhase;
+import io.github.sinawatra.khmerdate.KhmerDate;
+import io.github.sinawatra.khmerdate.MonthIndex;
+import io.github.sinawatra.khmerdate.MoonPhase;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
 

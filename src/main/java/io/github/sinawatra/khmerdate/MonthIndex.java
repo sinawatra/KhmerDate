@@ -1,4 +1,4 @@
-package com.khmerdate;
+package io.github.sinawatra.khmerdate;
 
 /** Khmer lunar months. {@link #PATHAMASADH} and {@link #TUTIYASADH} replace {@link #ASADH} in leap-month years. */
 public enum MonthIndex {

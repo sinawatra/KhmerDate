@@ -1,4 +1,4 @@
-package com.khmerdate;
+package io.github.sinawatra.khmerdate;
 
 /** Half of the lunar month. */
 public enum MoonPhase {

@@ -1,4 +1,4 @@
-package com.khmerdate;
+package io.github.sinawatra.khmerdate;
 
 /** Gregorian months in Khmer, January first. */
 public enum SolarMonth {

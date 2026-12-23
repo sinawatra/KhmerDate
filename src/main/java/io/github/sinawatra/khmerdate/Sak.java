@@ -1,4 +1,4 @@
-package com.khmerdate;
+package io.github.sinawatra.khmerdate;
 
 /** The ten-year Sak cycle. */
 public enum Sak {

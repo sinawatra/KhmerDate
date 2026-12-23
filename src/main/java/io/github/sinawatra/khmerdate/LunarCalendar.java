@@ -1,4 +1,4 @@
-package com.khmerdate;
+package io.github.sinawatra.khmerdate;
 
 /** Leap-year rules and month lengths of the Khmer lunar calendar, by Buddhist Era year. */
 final class LunarCalendar {

@@ -1,4 +1,4 @@
-package com.khmerdate;
+package io.github.sinawatra.khmerdate;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;

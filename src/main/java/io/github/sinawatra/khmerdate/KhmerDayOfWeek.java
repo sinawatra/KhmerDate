@@ -1,4 +1,4 @@
-package com.khmerdate;
+package io.github.sinawatra.khmerdate;
 
 /** Days of the week, Sunday first (unlike {@link java.time.DayOfWeek}). */
 public enum KhmerDayOfWeek {
