@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="KhmerDate logo" width="160">
+</p>
+
 # KhmerDate
 
 Khmer lunar calendar for Java: convert dates between Gregorian and Khmer, format them in Khmer, and find Khmer New Year.
